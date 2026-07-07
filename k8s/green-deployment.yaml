@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payment-service-green
+  labels:
+    app: payment-service
+    track: green
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: payment-service
+      track: green
+  template:
+    metadata:
+      labels:
+        app: payment-service
+        track: green
+    spec:
+      containers:
+        - name: payment-service
+          image: fintechacr123.azurecr.io/payment-service:latest
+          ports:
+            - containerPort: 5000
+          env:
+            - name: FLASK_ENV
+              value: production
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 5000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 5000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+            failureThreshold: 3

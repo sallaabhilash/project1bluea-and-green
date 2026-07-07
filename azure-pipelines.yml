@@ -1,0 +1,76 @@
+trigger:
+  branches:
+    include:
+      - main
+      - master
+
+variables:
+  pythonVersion: '3.11'
+  imageName: payment-service
+  acrName: '$(ACR_NAME)'
+  aksClusterName: '$(AKS_CLUSTER_NAME)'
+  aksResourceGroup: '$(AKS_RESOURCE_GROUP)'
+  kubernetesNamespace: 'default'
+  azureServiceConnection: '$(AZURE_SERVICE_CONNECTION)'
+
+stages:
+- stage: Build
+  displayName: Build and push Docker image
+  jobs:
+  - job: Build
+    pool:
+      vmImage: ubuntu-latest
+    steps:
+    - task: UsePythonVersion@0
+      inputs:
+        versionSpec: '$(pythonVersion)'
+        addToPath: true
+
+    - script: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+      displayName: Install Python dependencies
+
+    - script: |
+        python -m compileall .
+      displayName: Validate Python source
+
+    - task: Docker@2
+      displayName: Build and push Docker image to Azure Container Registry
+      inputs:
+        containerRegistry: '$(azureServiceConnection)'
+        repository: $(acrName)/$(imageName)
+        command: buildAndPush
+        Dockerfile: Dockerfile
+        tags: |
+          $(Build.BuildId)
+
+- stage: Deploy
+  displayName: Deploy to AKS
+  dependsOn: Build
+  condition: succeeded()
+  jobs:
+  - deployment: DeployToAKS
+    displayName: Deploy to AKS
+    environment: 'aks'
+    pool:
+      vmImage: ubuntu-latest
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - task: AzureCLI@2
+            displayName: Configure AKS credentials and deploy
+            inputs:
+              azureSubscription: '$(azureServiceConnection)'
+              scriptType: bash
+              scriptLocation: inlineScript
+              inlineScript: |
+                az aks get-credentials --resource-group $(aksResourceGroup) --name $(aksClusterName) --overwrite-existing
+                kubectl apply -f k8s/blue-deployment.yaml
+                kubectl apply -f k8s/green-deployment.yaml
+                kubectl apply -f k8s/service.yaml
+                kubectl set image deployment/payment-service-blue payment-service=$(acrName)/$(imageName):$(Build.BuildId) --namespace $(kubernetesNamespace) || true
+                kubectl set image deployment/payment-service-green payment-service=$(acrName)/$(imageName):$(Build.BuildId) --namespace $(kubernetesNamespace) || true
+                kubectl rollout status deployment/payment-service-blue --namespace $(kubernetesNamespace)
+                kubectl rollout status deployment/payment-service-green --namespace $(kubernetesNamespace)

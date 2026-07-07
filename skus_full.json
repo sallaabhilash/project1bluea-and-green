@@ -1,0 +1,7873 @@
+[
+  {
+    "capabilities": [
+      {
+        "name": "MaximumPlatformFaultDomainCount",
+        "value": "2"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Aligned",
+    "resourceType": "availabilitySets",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaximumPlatformFaultDomainCount",
+        "value": "3"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Classic",
+    "resourceType": "availabilitySets",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "65536"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "1"
+      },
+      {
+        "name": "MaxIOpsReadWrite",
+        "value": "80000"
+      },
+      {
+        "name": "MinIOpsReadWrite",
+        "value": "3000"
+      },
+      {
+        "name": "MaxBandwidthMBpsReadWrite",
+        "value": "2000"
+      },
+      {
+        "name": "MinBandwidthMBpsReadWrite",
+        "value": "125"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "15"
+      },
+      {
+        "name": "MinIOSizeKiBps",
+        "value": "4"
+      },
+      {
+        "name": "MaxIOSizeKiBps",
+        "value": "256"
+      },
+      {
+        "name": "MinIopsReadOnly",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIopsReadOnly",
+        "value": "80000"
+      },
+      {
+        "name": "MinBandwidthMBpsReadOnly",
+        "value": "125"
+      },
+      {
+        "name": "MaxBandwidthMBpsReadOnly",
+        "value": "2000"
+      },
+      {
+        "name": "MaxIopsPerGiBReadWrite",
+        "value": "500"
+      },
+      {
+        "name": "MaxIopsPerGiBReadOnly",
+        "value": "500"
+      },
+      {
+        "name": "MinIopsPerGiBReadWrite",
+        "value": "1"
+      },
+      {
+        "name": "MinIopsPerGiBReadOnly",
+        "value": "1"
+      },
+      {
+        "name": "BillingPartitionSizes",
+        "value": "1, 2, 3, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 3072, 4096, 5120, 6144, 7168, 8192, 9216, 10240, 11264, 12288, 13312, 14336, 15360, 16384, 17408, 18432, 19456, 20480, 21504, 22528, 23552,24576,25600,26624,27648,28672,29696,30720,31744,32768,33792,34816,35840,36864,37888,38912,39936,40960,41984,43008,44032,45056,46080,47104,48128,49152,50176,51200,52224,53248,54272,55296,56320,57344,58368,59392,60416,61440,62464,63488,64512,65536"
+      },
+      {
+        "name": "PlatformFaultDomainCount",
+        "value": "2"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "PremiumV2_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "0"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P1",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "5400000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "123"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P10",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "1100"
+      },
+      {
+        "name": "MinIOps",
+        "value": "1100"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "125"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "125"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "4320000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "79"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P15",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P2",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "2300"
+      },
+      {
+        "name": "MinIOps",
+        "value": "2300"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "2160000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "35"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P20",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P3",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "300"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "8000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "5000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "5000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "200"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "200"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P30",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P4",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "600"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "16000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P40",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P50",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "240"
+      },
+      {
+        "name": "MinIOps",
+        "value": "240"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "50"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "50"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "5868000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "211"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P6",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "16000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "16000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P60",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "18000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "18000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P70",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32767"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "20000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "20000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "900"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "900"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P80",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "0"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P1",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "5400000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "123"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P10",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "1100"
+      },
+      {
+        "name": "MinIOps",
+        "value": "1100"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "125"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "125"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "4320000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "79"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P15",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P2",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "2300"
+      },
+      {
+        "name": "MinIOps",
+        "value": "2300"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "2160000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "35"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P20",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P3",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "300"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "8000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "5000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "5000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "200"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "200"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P30",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "120"
+      },
+      {
+        "name": "MinIOps",
+        "value": "120"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "25"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "6084000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "255"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P4",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "600"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "16000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P40",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "7500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P50",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "240"
+      },
+      {
+        "name": "MinIOps",
+        "value": "240"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "50"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "50"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "3500"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "170"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "30"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "5868000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "211"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P6",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "16000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "16000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P60",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "18000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "18000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P70",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32767"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "900"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "20000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "20000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "20000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "900"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "900"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "P80",
+    "tier": "Premium"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "0"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E1",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E10",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E15",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E2",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E20",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E3",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "150"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "1500"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "1000"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "900000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "342"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E30",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E4",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "300"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E40",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "600"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E50",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E6",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "750"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "400"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "400"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E60",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "750"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "4000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "4000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "600"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "600"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E70",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32767"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "750"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "6000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "6000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "1"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "2"
+            ]
+          },
+          {
+            "capabilities": [
+              {
+                "name": "MaxFaultDomainCountInZone",
+                "value": "2"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E80",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "0"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E1",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E10",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E15",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E2",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E20",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E3",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "150"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "1500"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "1000"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "250"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "900000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "342"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E30",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E4",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "300"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E40",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "600"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E50",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "100"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "3"
+      },
+      {
+        "name": "MaxBurstIops",
+        "value": "600"
+      },
+      {
+        "name": "MaxBurstBandwidthMBps",
+        "value": "150"
+      },
+      {
+        "name": "MaxBurstDurationInMin",
+        "value": "1800"
+      },
+      {
+        "name": "BurstCreditBucketSizeInIO",
+        "value": "180000"
+      },
+      {
+        "name": "BurstCreditBucketSizeInGiB",
+        "value": "162"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E6",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "750"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "400"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "400"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E60",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "750"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "4000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "4000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "600"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "600"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E70",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32767"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "750"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "6000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "6000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "6000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "750"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "10"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "StandardSSD_ZRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "E80",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "1"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S10",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "128"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "1"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S15",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "256"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "2"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S20",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "512"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "150"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "1500"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S30",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "0"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "1"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S4",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "1024"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "300"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S40",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "2048"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "500"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S50",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "64"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "32"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "500"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "1"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S6",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4096"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "500"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "1300"
+      },
+      {
+        "name": "MinIOps",
+        "value": "500"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "300"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "60"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S60",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "8192"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "500"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "1300"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "300"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S70",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "32767"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "16384"
+      },
+      {
+        "name": "MaxBandwidthMBpsPerformancePlus",
+        "value": "500"
+      },
+      {
+        "name": "MaxIOpsPerformancePlus",
+        "value": "3000"
+      },
+      {
+        "name": "MaxIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MinIOps",
+        "value": "2000"
+      },
+      {
+        "name": "MaxBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MinBandwidthMBps",
+        "value": "500"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "5"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "S80",
+    "tier": "Standard"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "MaxSizeGiB",
+        "value": "65536"
+      },
+      {
+        "name": "MinSizeGiB",
+        "value": "4"
+      },
+      {
+        "name": "MaxIOpsReadWrite",
+        "value": "400000"
+      },
+      {
+        "name": "MinIOpsReadWrite",
+        "value": "100"
+      },
+      {
+        "name": "MaxBandwidthMBpsReadWrite",
+        "value": "10000"
+      },
+      {
+        "name": "MinBandwidthMBpsReadWrite",
+        "value": "1"
+      },
+      {
+        "name": "MaxValueOfMaxShares",
+        "value": "15"
+      },
+      {
+        "name": "MinIOSizeKiBps",
+        "value": "0"
+      },
+      {
+        "name": "MaxIOSizeKiBps",
+        "value": "256"
+      },
+      {
+        "name": "MinIopsReadOnly",
+        "value": "100"
+      },
+      {
+        "name": "MaxIopsReadOnly",
+        "value": "400000"
+      },
+      {
+        "name": "MinBandwidthMBpsReadOnly",
+        "value": "1"
+      },
+      {
+        "name": "MaxBandwidthMBpsReadOnly",
+        "value": "10000"
+      },
+      {
+        "name": "MaxIopsPerGiBReadWrite",
+        "value": "1000"
+      },
+      {
+        "name": "MaxIopsPerGiBReadOnly",
+        "value": "1000"
+      },
+      {
+        "name": "MinIopsPerGiBReadWrite",
+        "value": "0"
+      },
+      {
+        "name": "MinIopsPerGiBReadOnly",
+        "value": "0"
+      },
+      {
+        "name": "BillingPartitionSizes",
+        "value": "4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 3072, 4096, 5120, 6144, 7168, 8192, 9216, 10240, 11264, 12288, 13312, 14336, 15360, 16384, 17408, 18432, 19456, 20480, 21504, 22528, 23552,24576,25600,26624,27648,28672,29696,30720,31744,32768,33792,34816,35840,36864,37888,38912,39936,40960,41984,43008,44032,45056,46080,47104,48128,49152,50176,51200,52224,53248,54272,55296,56320,57344,58368,59392,60416,61440,62464,63488,64512,65536"
+      },
+      {
+        "name": "PlatformFaultDomainCount",
+        "value": "2"
+      }
+    ],
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "UltraSSD_LRS",
+    "resourceType": "disks",
+    "restrictions": [],
+    "size": "U",
+    "tier": "Ultra"
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDADSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DADSv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "96"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDASv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DASv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDASv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DASv4-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDASv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DASv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "144"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "80"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDav6Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Dasv6_Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "48"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "1"
+      },
+      {
+        "name": "Cores",
+        "value": "48"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDDCSv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DCdsv3-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "8"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "1"
+      },
+      {
+        "name": "Cores",
+        "value": "8"
+      }
+    ],
+    "family": "standardDCSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": [
+          "2",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DCSv2-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "48"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "1"
+      },
+      {
+        "name": "Cores",
+        "value": "48"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDCSv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3"
+            ]
+          }
+        ],
+        "zones": [
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DCsv3-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDDSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DDSv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDDSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DDSv4-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDDSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DDSv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDSv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DSv3-Type3",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDSv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DSv3-Type4",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DSv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DSv4-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardDSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "DSv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEADSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EADSv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "96"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEASv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EASv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEASv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EASv4-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEASv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EASv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "144"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "80"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEav6Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "3",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Easv6_Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEBDSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Ebdsv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEBSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Ebsv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEDSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EDSv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEDSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EDSv4-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardEDSv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "EDSv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardESv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "ESv3-Type3",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardESv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "ESv3-Type4",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardESv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "ESv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardESv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "ESv4-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardESv5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "ESv5-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "72"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "48"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardFSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "FSv2-Type2",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "52"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardFSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "FSv2-Type3",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardFSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "FSv2-Type4",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "112"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardLASv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Lasv3-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "80"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      }
+    ],
+    "family": "standardLSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "LSv2-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "119"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "standardLSv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "2",
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Lsv3-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "192"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "224"
+      }
+    ],
+    "family": "standardMDSMediumMemoryv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Mdmsv2MedMem-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "192"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "224"
+      }
+    ],
+    "family": "standardMDSMediumMemoryv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Mdsv2MedMem-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "192"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "224"
+      }
+    ],
+    "family": "standardMSMediumMemoryv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Mmsv2MedMem-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "128"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "112"
+      }
+    ],
+    "family": "standardMSFamily",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "MS-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "128"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "112"
+      }
+    ],
+    "family": "standardMSFamily",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "MSm-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "416"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "224"
+      }
+    ],
+    "family": "standardMSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "MSmv2-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "416"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "224"
+      }
+    ],
+    "family": "standardMSv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "MSv2-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "192"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "224"
+      }
+    ],
+    "family": "standardMSMediumMemoryv2Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Msv2MedMem-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "72"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "36"
+      },
+      {
+        "name": "SupportsAutoplacement",
+        "value": "True"
+      }
+    ],
+    "family": "StandardNVADSA10v5Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "2",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "NVadsA10v5_Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "128"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "64"
+      }
+    ],
+    "family": "standardNVSv4Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "3",
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "NVASv4-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "capabilities": [
+      {
+        "name": "vCPUs",
+        "value": "48"
+      },
+      {
+        "name": "vCPUsPerCore",
+        "value": "2"
+      },
+      {
+        "name": "Cores",
+        "value": "28"
+      }
+    ],
+    "family": "standardNVSv3Family",
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [
+          {
+            "capabilities": [
+              {
+                "name": "UltraSSDAvailable",
+                "value": "True"
+              }
+            ],
+            "name": [
+              "1",
+              "2"
+            ]
+          }
+        ],
+        "zones": [
+          "2",
+          "1"
+        ]
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "NVSv3-Type1",
+    "resourceType": "hostGroups/hosts",
+    "restrictions": []
+  },
+  {
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Premium_LRS",
+    "resourceType": "snapshots",
+    "restrictions": [],
+    "tier": "Premium"
+  },
+  {
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_LRS",
+    "resourceType": "snapshots",
+    "restrictions": [],
+    "tier": "Standard"
+  },
+  {
+    "locationInfo": [
+      {
+        "location": "uksouth",
+        "zoneDetails": [],
+        "zones": []
+      }
+    ],
+    "locations": [
+      "uksouth"
+    ],
+    "name": "Standard_ZRS",
+    "resourceType": "snapshots",
+    "restrictions": [],
+    "tier": "Standard"
+  }
+]
